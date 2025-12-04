@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer components {
+    /* Дополнительные карточки */
+    .card-kit {
+        @apply bg-white rounded-lg shadow-lg overflow-hidden;
+    }
+    .card-header-kit {
+        @apply bg-kitBlue text-white py-2 px-4 font-bold;
+    }
+    .card-body-kit {
+        @apply p-4 space-y-2;
+    }
+}
+
+
+/* Дополнительные карточки */
+.card-kit {
+    @apply bg-white rounded-lg shadow-lg overflow-hidden;
+}
+.card-header-kit {
+    @apply bg-kitBlue text-white py-2 px-4 font-bold;
+}
+.card-body-kit {
+    @apply p-4 space-y-2;
+}
+
+.card {
+    transition: transform 0.2s;
+    border-radius: 0.75rem;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.list-group-item-action {
+    transition: all 0.2s;
+}
+
+.badge {
+    font-weight: 500;
+}
+
+.dropdown-menu {
+    border: 1px solid rgba(0,0,0,0.1);
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+}
+
